@@ -1,0 +1,25 @@
+{
+  "source": {
+    "implementation": "mlspp through discord/libdave",
+    "libdaveRelease": "v1.1.1/cpp",
+    "mlsppRevision": "1cc50a124a3bc4e143a787ec934280dc70c1034d"
+  },
+  "baseSecret": "000102030405060708090a0b0c0d0e0f",
+  "generations": [
+    {
+      "generation": 0,
+      "key": "58fc013108dbf996ef651e3f01658bfb",
+      "nonce": "7f60fc3bc8164d0151e1b458"
+    },
+    {
+      "generation": 1,
+      "key": "9cddc08f0c8a7cfecabfe757dc33b039",
+      "nonce": "8c56fb4ec3445406756e612b"
+    },
+    {
+      "generation": 255,
+      "key": "c15155122db6f2bc0941e75952c9f273",
+      "nonce": "0d15cc8b616034dba0f2372a"
+    }
+  ]
+}

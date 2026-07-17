@@ -1,0 +1,11 @@
+{
+  "source": {
+    "implementation": "discord/libdave",
+    "release": "v1.1.1/cpp",
+    "protocolVersion": 1
+  },
+  "key": "000102030405060708090a0b0c0d0e0f",
+  "nonce": 1,
+  "plaintext": "0dc5aedd5bdc3f20be5697e54dd1f437",
+  "encrypted": "7ea193705a273299dfd4749b0da06a8289aa8da0c93901af010cfafa"
+}
